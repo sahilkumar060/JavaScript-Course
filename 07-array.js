@@ -1,4 +1,5 @@
-// this is the array object
+// A JavaScript array is a single, ordered list used to store multiple values inside a single variable. Arrays are zero-indexed (the first item is at index 0), dynamically sized, and can hold mixed data types like numbers, strings, objects, and even other arrays.
+
 
 // const arr = [{
 //     Name: "sahil",
@@ -14,6 +15,8 @@
 // }
 // ];
 
+
+// Array Method
 
 // forEach traverse all the data in the array or object
 
